@@ -1,0 +1,25 @@
+# --- Core LangChain ---
+langchain>=0.3.0,<0.4.0
+langchain-community>=0.3.0,<0.4.0
+langchain-core>=0.3.0,<0.4.0
+
+# --- LLMs (pick what you use, both are here so you can swap) ---
+langchain-google-genai>=2.0.0      # Gemini
+langchain-openai>=0.2.0            # OpenAI (optional fallback)
+
+# --- Embeddings (free, local, no API key) ---
+langchain-huggingface>=0.1.0
+sentence-transformers>=3.0.0
+
+# --- Vector DB ---
+langchain-chroma>=0.1.0
+chromadb>=0.5.0
+
+# --- PDF loading ---
+pypdf>=5.0.0
+
+# --- UI ---
+streamlit>=1.40.0
+
+# --- Config / env vars ---
+python-dotenv>=1.0.0
